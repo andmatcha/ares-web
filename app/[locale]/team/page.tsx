@@ -66,8 +66,8 @@ export default function TeamPage() {
     <>
       <Hero
         title="Our Team"
-        imagePath="/images/ERC-zentai.jpg"
-        imagePosition="center 51%"
+        imagePath="/images/team-hero-wide.webp"
+        imagePosition="center"
       />
       <Section id="about" className="flex flex-col gap-10 items-center">
         <div className="flex -mb-8 md:mb-0 justify-center items-center gap-4">
@@ -83,7 +83,7 @@ export default function TeamPage() {
         <div className="px-[10%] flex flex-col md:flex-row justify-center items-center gap-4 md:gap-10">
           <div className="md:w-2/5 rounded-sm overflow-hidden">
             <img
-              src="/images/zentai-team.jpg"
+              src="/images/ERC-zentai.jpg"
               alt=""
               className="w-full object-contain"
             />
