@@ -6,9 +6,9 @@ export const rovers = [
 ];
 
 export const mainImages = [
-  { src: "/images/urc2025_01.jpg", alt: "URC2025" },
-  { src: "/images/urc2025_03.jpg", alt: "URC2025" },
-  { src: "/images/ares9_01.jpg", alt: "ARES9" },
-  { src: "/images/ares9_02.jpg", alt: "ARES9" },
-  { src: "/images/urc2025_02.jpg", alt: "URC2025" },
+  { src: "/images/urc2026rover-3.jpeg", alt: "ARES9" },
+  { src: "/images/urc2026rover-4.JPG", alt: "ARES9" },
+  { src: "/images/urc2026rover-science.JPG", alt: "ARES9" },
+  { src: "/images/zentai-URC.JPG", alt: "URC2026" },
+  { src: "/images/ERC-ceremony.jpg", alt: "ERC2026" },
 ];
